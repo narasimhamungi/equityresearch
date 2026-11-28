@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "ruff>=0.6"]
+dev = ["pytest>=8.0", "ruff>=0.6", "matplotlib>=3.7"]
 # scripts/check_dispersion.py only; nothing under src/ or tests/ imports it
 live = ["valuationlab @ git+https://github.com/narasimhamungi/valuationlab.git@v0.2.0"]
 
