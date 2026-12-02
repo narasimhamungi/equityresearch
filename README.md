@@ -1,6 +1,6 @@
 # J&J initiation: what the market pays for pharma
 
-[![CI](https://github.com/narasimhamungi/equityresearch/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/equityresearch/actions/workflows/ci.yml)
+[![CI](https://github.com/narasimhamungi/jnj-initiation-report/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/jnj-initiation-report/actions/workflows/ci.yml)
 
 An initiation-of-coverage report on Johnson & Johnson: [REPORT.md](REPORT.md). The usual ending is a rating and a target price. Here every standard valuation method fails its own fitness test (the DCF is 82% terminal value, two sourced precedents sit 2.6x apart, the pharma comps span 3.0x), so the report values the one segment that passes, MedTech, and asks what the market is already paying for the rest.
 
@@ -8,7 +8,7 @@ The answer is about 9.0x revenue for Innovative Medicine, roughly twice the phar
 
 Scenario inputs are sourced to J&J's FY2025 results, the 2026 IRA effective dates and the 27 July 2026 talc 8-K. Three items sit outside the numbers and are disclosed on every run: the $5.5bn talc cash, acquisition spend (modelled buybacks run about 2.3x actual because the sweep has no M&A line), and equity-compensation issuance.
 
-Built on [Trellis](https://github.com/narasimhamungi/trellis) (SEC XBRL statements and forecast) and [ValuationLab](https://github.com/narasimhamungi/valuationlab) (DCF, comps, precedents, sum-of-the-parts). The Python package is `equityresearch`.
+Built on [sec-three-statement-model](https://github.com/narasimhamungi/sec-three-statement-model) (SEC XBRL statements and forecast) and [dcf-comps-valuation](https://github.com/narasimhamungi/dcf-comps-valuation) (DCF, comps, precedents, sum-of-the-parts). The Python package is `equityresearch`.
 
 [![One-page overview](docs/overview.png)](docs/overview.pdf)
 

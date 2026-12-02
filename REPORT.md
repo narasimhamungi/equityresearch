@@ -10,7 +10,7 @@ Inputs as of 2026-09-17. Every figure below is reproducible; commands are in the
 An initiation report is expected to end in a rating and a target price. This one does
 not, and the reason is the finding.
 
-[ValuationLab](https://github.com/narasimhamungi/valuationlab) applies three valuation
+[dcf-comps-valuation](https://github.com/narasimhamungi/dcf-comps-valuation) applies three valuation
 methods to J&J and disqualifies all three on measured thresholds. The DCF's terminal
 value is **82% of enterprise value**, so the conclusion restates the WACC and terminal
 growth assumptions rather than reading the forecast. The precedent transactions spread
@@ -216,7 +216,7 @@ cancels — but the threshold should not be quoted as a clean test in isolation.
 
 ### 4.4 What J&J pays for growth
 
-[DealLab](https://github.com/narasimhamungi/deallab) models the closed J&J/Abiomed
+[jnj-abiomed-merger-model](https://github.com/narasimhamungi/jnj-abiomed-merger-model) models the closed J&J/Abiomed
 transaction on disclosed terms. After crediting every identified synergy at present
 value, **$7.4bn of the price — 41.3% — is unaccounted for**. That is the amount paid for
 benefits nobody has articulated: option value, strategic positioning, or overpayment.
